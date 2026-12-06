@@ -1,0 +1,29 @@
+{
+  "title": "ECRA Learning Resources",
+  "brand_tag": {"en": "Learning resources", "ar": "مصادر التعلم"},
+  "hero": {
+    "en": {"title": "Learn and grow with ECRA",
+           "text": "Professional development programs for early-childhood leaders, teachers and support staff, to help your center improve on what the ECRA self-assessment shows."},
+    "ar": {"title": "تعلّم وتطوّر مع ECRA",
+           "text": "برامج تطوير مهني لقيادات ومعلمي ومساعدي الطفولة المبكرة، تساعد مركزك على التحسن في الجوانب التي يكشفها التقييم الذاتي في ECRA."}
+  },
+  "categories": {
+    "leaders": {"en": "Courses for Leaders", "ar": "برامج للقيادات"},
+    "teachers": {"en": "Courses for Teachers", "ar": "برامج للمعلمين"},
+    "supportStaff": {"en": "Courses for Teaching Assistants", "ar": "برامج لمساعدي المعلمين"},
+    "specialists": {"en": "Specialist Courses", "ar": "برامج تخصصية"},
+    "LearnPro": {"en": "LearnPro", "ar": "LearnPro"}
+  },
+  "ui": {
+    "en": {"more": "Read more", "back": "All learning resources", "audience": "Who it is for",
+           "topics": "What it covers", "outcomes": "What you will gain", "format": "Format",
+           "duration": "Duration", "certificate": "Certificate", "accreditation": "Accreditation",
+           "language": "Language", "lang_en": "English", "lang_ar": "Arabic",
+           "note": "This page is for information only. The ECRA app does not sell courses or offer paid content."},
+    "ar": {"more": "اقرأ المزيد", "back": "جميع مصادر التعلم", "audience": "لمن هذا البرنامج",
+           "topics": "محتوى البرنامج", "outcomes": "ما ستكتسبه", "format": "طريقة التعلم",
+           "duration": "المدة", "certificate": "الشهادة", "accreditation": "الاعتماد",
+           "language": "اللغة", "lang_en": "الإنجليزية", "lang_ar": "العربية",
+           "note": "هذه الصفحة للمعلومات فقط. تطبيق ECRA لا يبيع برامج تدريبية ولا يقدم محتوى مدفوعًا."}
+  }
+}
