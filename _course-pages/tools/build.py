@@ -32,7 +32,7 @@ site = json.load(open(os.path.join(DATA, "site.json"), encoding="utf-8"))
 
 # --- Guard: no sales content --------------------------------------------------
 BANNED = re.compile(
-    r"/shop/|/cart|/checkout|add to cart|buy now|\bprice\b|\bpromo|discount|% ?off\b|\bSAR\b|"
+    r"/shop/|/cart|/checkout|add to cart|buy now|\bprice\b|\bpromo\b|promo ?code|coupon|discount|% ?off\b|\bSAR\b|"
     r"\bsubscri|ر\.س|ريال|السعر|اشتراك|اشترِ|اشتري|سلة|خصم|كود",
     re.I)
 problems = []
@@ -131,6 +131,7 @@ for c in courses:
 for slug, group in by_slug.items():
     lang = group[0]["lang"]
     body = "".join(course_block(c, True) for c in group)
+    body += f'<p class="provider">{e(t(lang, "provider"))}</p>'
     body += f'<p><a class="back" href="../">{e(t(lang, "back"))}</a></p>'
     out = os.path.join(DIST, slug)
     os.makedirs(out)
@@ -140,7 +141,8 @@ for slug, group in by_slug.items():
 # Landing page.
 hero = "".join(
     f'<section class="hero" data-lang="{l}" dir="{"rtl" if l == "ar" else "ltr"}" lang="{l}">'
-    f'<h1>{e(site["hero"][l]["title"])}</h1><p>{e(site["hero"][l]["text"])}</p></section>'
+    f'<h1>{e(site["hero"][l]["title"])}</h1><p>{e(site["hero"][l]["text"])}</p>'
+    f'<p class="provider">{e(t(l, "provider"))}</p></section>'
     for l in ("en", "ar"))
 switch = ('<div class="switch" role="group" aria-label="Language">'
           '<button data-set="en">English</button><button data-set="ar">العربية</button></div>')

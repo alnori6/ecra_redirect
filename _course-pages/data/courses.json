@@ -1,33 +1,36 @@
 [
   {
     "slug": "leading-change-in-early-childhood-centers-utilizing-ecra-standards-to-elevate-practice",
-    "lang": "ar",
-    "category": "leaders",
-    "title": "قيادة التغيير في مراكز الطفولة المبكرة",
-    "image": "https://arabianchild.org/wp-content/uploads/2025/08/short-courses-15.jpeg",
-    "summary": "صُمم هذا البرنامج لتزويد المشاركين بالمعرفة العملية والأدوات الحديثة التي تساعدهم على تطوير المهارات، رفع جودة الممارسة، وتحقيق أثر ملموس في بيئة العمل. يجمع بين المحتوى المهني الموجّه، والتطبيق العملي، والإرشاد المتخصص ليمنحك تجربة تعلّم واضحة، مرنة، ومرتبطة باحتياجات الواقع.",
-    "audience": [],
-    "topics": [],
-    "outcomes": [],
-    "format": "",
-    "duration": "",
-    "accreditation": "",
-    "certificate": ""
-  },
-  {
-    "slug": "leading-change-in-early-childhood-centers-utilizing-ecra-standards-to-elevate-practice",
     "lang": "en",
     "category": "leaders",
     "title": "Leading Change in Early Childhood Centers: Utilizing ECRA Standards to Elevate Practice",
-    "image": "https://arabianchild.org/wp-content/uploads/2025/08/short-courses-15.jpeg",
+    "image": "https://arabianchild.org/wp-content/uploads/2025/08/ECRA.png",
     "summary": "This program is designed to equip participants with practical knowledge and modern tools that help them develop their skills, improve the quality of practice, and create meaningful impact in the workplace. It combines focused professional content, hands-on application, and expert guidance to provide a learning experience that is clear, flexible, and closely connected to real-world needs.",
-    "audience": [],
-    "topics": [],
-    "outcomes": [],
-    "format": "",
-    "duration": "",
-    "accreditation": "",
-    "certificate": ""
+    "audience": [
+      "Directors of nurseries, kindergartens, and early childhood centers",
+      "Academic supervisors",
+      "Leadership teams committed to quality assurance and continuous improvement"
+    ],
+    "topics": [
+      "Understanding the ECRA framework: mission, domains, standards, accreditation tiers",
+      "Accreditation process and evidence collection",
+      "Application, self-assessment, and documentation",
+      "On-site visits and report interpretation",
+      "Quality improvement and action planning",
+      "Change management and change leadership",
+      "Stakeholder communication and transparency"
+    ],
+    "outcomes": [
+      "Understand ECRA principles, domains, and accreditation tiers",
+      "Conduct a comprehensive self-assessment",
+      "Gather and document evidence aligned with ECRA standards",
+      "Develop action plans informed by accreditation feedback",
+      "Apply change management techniques and communicate with parents, staff, and the community"
+    ],
+    "format": "Remote / online training via Zoom or equivalent",
+    "duration": "2 training days, 6 hours total (3 hours daily)",
+    "accreditation": "ECRA (USA) and TVTC (Saudi Arabia)",
+    "certificate": "Certificate issued in both Arabic and English"
   },
   {
     "slug": "ncfe-cache-level-5-diploma-in-leadership-for-children-and-young-peoples-services",
@@ -36,28 +39,72 @@
     "title": "NCFE CACHE Level 5 Diploma",
     "image": "https://arabianchild.org/wp-content/uploads/2025/09/cache-level-5-diploma-instructor-led-2.png",
     "summary": "in Leadership for Children & Young People’s Services",
-    "audience": [],
-    "topics": [],
-    "outcomes": [],
-    "format": "",
-    "duration": "",
-    "accreditation": "",
-    "certificate": ""
+    "audience": [
+      "Nursery managers, deputy managers, and early learning center managers",
+      "Kindergarten directors and preschool leaders",
+      "Senior teachers moving into management",
+      "Quality officers, programme coordinators, and assistant unit or centre managers"
+    ],
+    "topics": [
+      "Children and young people's development",
+      "Communication systems and speech, language and communication support",
+      "Concerns and complaints procedures",
+      "Safeguarding policies and procedures",
+      "Well-being and resilience",
+      "Health and safety and risk management",
+      "Work-based research project",
+      "Partnership working and multi-agency work",
+      "Professional development and equality, diversity and inclusion",
+      "Change, team leadership, supervision, and staff appraisal"
+    ],
+    "outcomes": [
+      "Teacher supervision and instructional excellence",
+      "Maintain quality standards and compliance frameworks",
+      "Lead staff appraisal, coaching, and performance",
+      "Champion child wellbeing and safe, inclusive practice",
+      "Establish center policies, procedures, and improvement cycles"
+    ],
+    "format": "E-learning or instructor-led with 1-to-1 learning support; workplace-based assessment",
+    "duration": "Total Qualification Time 900 hours; 12 months access; 90 credits; 17 units",
+    "accreditation": "NCFE CACHE (UK) in partnership with Arabian Child; KHDA accredited",
+    "certificate": "NCFE CACHE Level 5 Diploma in Leadership for Health and Social Care and Children and Young People's Services (Children and Young People's Management Pathway); verifiable e-certificate"
   },
   {
     "slug": "ncfe-cache-level-5-professional-diploma-in-leading-childrens-services-ar",
     "lang": "ar",
     "category": "leaders",
     "title": "دبلوم كاش المستوى الخامس",
-    "image": "https://arabianchild.org/wp-content/uploads/2025/09/cache-level-5-diploma-instructor-led-AR-1.png",
+    "image": "https://arabianchild.org/wp-content/uploads/2025/09/cache-level-5-diploma-instructor-led-AR-2.png",
     "summary": "في قيادة مراكز الطفولة المبكرة(قائدة الطفولة المبكرة)",
-    "audience": [],
-    "topics": [],
-    "outcomes": [],
-    "format": "",
-    "duration": "",
-    "accreditation": "",
-    "certificate": ""
+    "audience": [
+      "مديرو الحضانات ونوابهم ومديرو مراكز التعلّم المبكر",
+      "مديرو رياض الأطفال وقادة مرحلة ما قبل المدرسة",
+      "المعلمون كبار الخبرة المنتقلون إلى الإدارة",
+      "مسؤولو الجودة ومنسقو البرامج ومساعدو مديري الوحدات أو المراكز"
+    ],
+    "topics": [
+      "نمو الأطفال والشباب",
+      "أنظمة التواصل ودعم النطق واللغة والتواصل",
+      "إجراءات الاستجابة للمخاوف والشكاوى",
+      "سياسات وإجراءات الحماية",
+      "الرفاهية والمرونة",
+      "الصحة والسلامة وإدارة المخاطر",
+      "مشروع بحثي قائم على العمل",
+      "العمل التشاركي والشراكات متعددة الجهات",
+      "التطوير المهني والمساواة والتنوع والشمول",
+      "تيسير التغيير وقيادة الفريق والإشراف وتقييم أداء الموظفين"
+    ],
+    "outcomes": [
+      "الإشراف على المعلمين والتميّز التعليمي",
+      "الحفاظ على معايير الجودة وأطر الامتثال",
+      "قيادة تقييم الموظفين وتدريبهم وأدائهم",
+      "تعزيز رفاهية الطفل والممارسة الآمنة والشاملة",
+      "وضع سياسات المركز وإجراءاته ودورات التحسين"
+    ],
+    "format": "تعلم إلكتروني أو بإشراف مدرب مع دعم تعلّم فردي 1:1 وتقييم قائم على بيئة العمل",
+    "duration": "إجمالي وقت التأهيل 900 ساعة، وصول لمدة 12 شهرًا، 90 ساعة معتمدة، 17 وحدة",
+    "accreditation": "NCFE CACHE (UK) بالشراكة مع الطفل العربي؛ معتمد من KHDA",
+    "certificate": "دبلوم NCFE CACHE المستوى الخامس في القيادة للرعاية الصحية والاجتماعية ومنشآت الأطفال والشباب (مسار إدارة خدمات الأطفال والشباب)، شهادة إلكترونية قابلة للتحقق"
   },
   {
     "slug": "aim4excellence-national-director-credential",
@@ -66,13 +113,34 @@
     "title": "Aim4Excellence™ National Director Credential",
     "image": "https://arabianchild.org/wp-content/uploads/2025/07/NCFE-CACHE-Level-2-Certificate-course-page.png",
     "summary": "In Partnership with McCormick Institute for Early Childhood",
-    "audience": [],
-    "topics": [],
-    "outcomes": [],
-    "format": "",
-    "duration": "",
-    "accreditation": "",
-    "certificate": ""
+    "audience": [
+      "Center directors and managers",
+      "Assistant directors and coordinators",
+      "Educators aspiring to leadership roles",
+      "Early years professionals seeking advancement"
+    ],
+    "topics": [
+      "Leading the Way",
+      "Recruiting, Selecting, and Orienting Staff",
+      "Promoting Peak Performance",
+      "Managing Program Operations",
+      "Building a Sound Business Strategy",
+      "Designing Indoor and Outdoor Environments",
+      "Supporting Children's Development and Learning",
+      "Facilitating Responsive Family Engagement",
+      "Evaluating Program Quality"
+    ],
+    "outcomes": [
+      "Lead with vision and manage operations and budgeting",
+      "Recruit, onboard, and retain effective staff",
+      "Design effective learning environments",
+      "Build strong family partnerships",
+      "Support children's learning and evaluate program quality"
+    ],
+    "format": "Fully online, flexible self-paced with live support; video, readings, interactive tasks, quizzes, and a final evaluation",
+    "duration": "9 modules, typically 6-9 months self-paced",
+    "accreditation": "McCormick Institute for Early Childhood at National Louis University (USA); TVTC and KHDA approved",
+    "certificate": "National Director Credential; certificate issued by National Louis University (USA), verifiable e-certificate"
   },
   {
     "slug": "certificate-of-administrative-excellence-american-for-early-childhood-director-qualification",
@@ -81,103 +149,202 @@
     "title": "شهادة التميز الإداري لتأهيل قيادات الطفولة المبكرة",
     "image": "https://arabianchild.org/wp-content/uploads/2025/09/NCFE-CACHE-Level-2-Certificate-course-AR.png",
     "summary": "بالتعاون مع معهد ماكورميك للطفولة المبكرة",
-    "audience": [],
-    "topics": [],
-    "outcomes": [],
-    "format": "",
-    "duration": "",
-    "accreditation": "",
-    "certificate": ""
+    "audience": [
+      "مديرات ومديرو المراكز",
+      "مساعدات ومساعدو المدير",
+      "منسقات ومنسقو البرامج",
+      "معلمات ومعلمون يطمحون لأدوار قيادية",
+      "مختصات ومختصو الطفولة المبكرة الباحثون عن تطوير مهني"
+    ],
+    "topics": [
+      "القيادة نحو التميز",
+      "استقطاب الموظفين واختيارهم وتهيئتهم",
+      "تعزيز الأداء المتميز",
+      "إدارة عمليات البرنامج",
+      "بناء استراتيجية عمل متينة",
+      "تصميم البيئات الداخلية والخارجية",
+      "دعم نمو الأطفال وتعلمهم",
+      "تمكين مشاركة الأسرة بفاعلية",
+      "تقييم جودة البرنامج"
+    ],
+    "outcomes": [
+      "القيادة برؤية واضحة وإدارة العمليات والميزانية",
+      "استقطاب الكوادر والاحتفاظ بهم",
+      "تصميم بيئات تعلم فعّالة",
+      "بناء شراكات قوية مع الأسر",
+      "دعم تعلم الأطفال وتقييم جودة البرنامج"
+    ],
+    "format": "أونلاين بالكامل بوتيرة ذاتية مرنة مع دعم مباشر؛ فيديوهات وقراءات ومهام تفاعلية واختبارات وتقييم نهائي",
+    "duration": "9 وحدات، المدة المتوقعة 6 إلى 9 أشهر",
+    "accreditation": "معهد ماكورميك للطفولة المبكرة بجامعة National Louis University؛ معتمد من TVTC وKHDA",
+    "certificate": "شهادة اعتماد المدير الوطني Aim4Excellence من جامعة National Louis University (الولايات المتحدة)، شهادة إلكترونية قابلة للتحقق"
   },
   {
     "slug": "cache2profac",
     "lang": "ar",
     "category": "teachers",
     "title": "شهادة كاش المستوى الثاني الاحترافية",
-    "image": "https://arabianchild.org/wp-content/uploads/2025/10/cache-level-3-instructor-led.png",
+    "image": "https://arabianchild.org/wp-content/uploads/2025/10/CACHE-Level-2-Pro-ITL-AR.png",
     "summary": "للعمل مع الأطفال في مراكز الطفولة المبكرة والمدارس الابتدائية",
-    "audience": [],
-    "topics": [],
-    "outcomes": [],
-    "format": "",
-    "duration": "",
-    "accreditation": "",
-    "certificate": ""
+    "audience": [
+      "معلمات ومساعدات في الحضانات ورياض الأطفال يرغبن في تقوية الأساس المهني المعتمد",
+      "معلمات الصفوف 1 إلى 3 والمعلمات المتخصصات (رياضة، فن، دين، موسيقى)",
+      "المهتمات بالطفولة المبكرة (18 سنة فأكثر) الراغبات في بداية مهنية معتمدة"
+    ],
+    "topics": [
+      "تطور الطفل من الولادة حتى 11 عامًا و11 شهرًا",
+      "اللعب والتعلم",
+      "استكشاف التشريعات وحماية الطفل",
+      "دور الممارس في رعاية الأطفال",
+      "التغذية",
+      "التطور الجسدي والنشاط البدني"
+    ],
+    "outcomes": [
+      "دعم نمو الطفل وتعلمه",
+      "تنظيم بيئة صفية آمنة ومحفزة",
+      "التعاون مع الأسرة وفريق العمل",
+      "الالتزام بالسياسات المهنية ومعايير حماية الطفل",
+      "بناء ملف إنجاز مهني"
+    ],
+    "format": "تدريب عن بُعد بإشراف مدرب: جلسة مباشرة أسبوعية عبر Microsoft Teams مع دراسة ذاتية عبر منصة LMS",
+    "duration": "حوالي 4 أشهر، 6 وحدات، 17 حصة مباشرة، حوالي 210 ساعات إجمالًا، 8 إلى 10 ساعات دراسة ذاتية أسبوعيًا",
+    "accreditation": "NCFE CACHE (المملكة المتحدة) عبر معهد الطفل العربي",
+    "certificate": "شهادة كاش المستوى الثاني الاحترافية للعمل مع الأطفال في مراكز الطفولة المبكرة والمدارس الابتدائية، شهادة إلكترونية قابلة للتحقق"
   },
   {
     "slug": "cache2profac-en",
     "lang": "en",
     "category": "teachers",
     "title": "NCFE CACHE Level 2 Certificate",
-    "image": "https://arabianchild.org/wp-content/uploads/2025/09/NCFE-CACHE-Level-2-Certificate.png",
+    "image": "https://arabianchild.org/wp-content/uploads/2025/09/CACHE-Level-2-Pro-ITL.png",
     "summary": "Working with Children in Early Years and Primary Settings",
-    "audience": [],
-    "topics": [],
-    "outcomes": [],
-    "format": "",
-    "duration": "",
-    "accreditation": "",
-    "certificate": ""
+    "audience": [
+      "Nursery or kindergarten teachers and assistants",
+      "Grade 1-3 and specialist teachers (PE, Art, Religion, Music)",
+      "Adults 18+ entering early childhood education"
+    ],
+    "topics": [
+      "Child development from birth to 11 years 11 months",
+      "Play and learning",
+      "Exploring legislation",
+      "The role of the childcare practitioner",
+      "Nutrition",
+      "Physical development and physical activity",
+      "Professional Skills Record in a real work placement"
+    ],
+    "outcomes": [
+      "Support child development and learning",
+      "Create a safe and stimulating classroom environment",
+      "Collaborate with families and colleagues",
+      "Follow professional policies and child protection standards"
+    ],
+    "format": "Remote live sessions once a week via Microsoft Teams, with 8-10 hours of study per week",
+    "duration": "4 months; Total Qualification Time 330 hours",
+    "accreditation": "NCFE CACHE (UK), delivered through the Arabian Child Institute; supported by HADAF",
+    "certificate": "NCFE CACHE Level 2 Certificate in Working with Children in Early Years and Primary Settings"
   },
   {
     "slug": "ncfe-cache-level-2-certificate-introducing-caring-for-children-and-young-people-2",
     "lang": "en",
     "category": "teachers",
     "title": "NCFE CACHE Level 2 Certificate",
-    "image": "https://arabianchild.org/wp-content/uploads/2025/09/NCFE-CACHE-Level-2-Certificate-course-page.jpg",
+    "image": "https://arabianchild.org/wp-content/uploads/2025/09/CACHE-Level-2-Certificate-Introducing-Caring-for-Children-and-Young-People-ITL.png",
     "summary": "Introducing Caring for Children and Young People",
-    "audience": [],
-    "topics": [],
-    "outcomes": [],
-    "format": "",
-    "duration": "",
-    "accreditation": "",
-    "certificate": ""
-  },
-  {
-    "slug": "ncfe-cache-level-2-introduction-to-childcare-ar",
-    "lang": "ar",
-    "category": "teachers",
-    "title": "شهادة كاش المستوى الثاني",
-    "image": "https://arabianchild.org/wp-content/uploads/2025/09/NCFE-CACHE-Level-2-Certificate-course-page-AR.jpg",
-    "summary": "مقدمة في العناية بالأطفال وخدمات اليافعين",
-    "audience": [],
-    "topics": [],
-    "outcomes": [],
-    "format": "",
-    "duration": "",
-    "accreditation": "",
-    "certificate": ""
+    "audience": [
+      "New childcare practitioners",
+      "Existing childcare practitioners",
+      "Adults 18+ with a high school certificate seeking a nursery or pre-school role"
+    ],
+    "topics": [
+      "Safeguarding the welfare of children and young people",
+      "Importance of play for early learning",
+      "The value of play to young children",
+      "Young children's development",
+      "Sharing learning experiences with children"
+    ],
+    "outcomes": [
+      "Safeguard the welfare of children and young people",
+      "Understand how play supports early learning",
+      "Understand development in the first 3 years",
+      "Prepare for roles such as Teaching Assistant, Trainee Teacher or Shadow Teacher",
+      "Progress to CACHE Level 3"
+    ],
+    "format": "Online, instructor-led and self-paced (e-learning)",
+    "duration": "4 months (120 days); Total Qualification Time 160 hours",
+    "accreditation": "NCFE CACHE (UK) in partnership with Arabian Child; KHDA accredited",
+    "certificate": "NCFE CACHE Level 2 Certificate Introducing Caring for Children and Young People"
   },
   {
     "slug": "cache-level3-diploma-in-early-childhood-ar",
     "lang": "ar",
     "category": "teachers",
     "title": "دبلوم كاش المستوى الثالث",
-    "image": "https://arabianchild.org/wp-content/uploads/2025/09/cache-level-3-Diploma-AR-1.png",
+    "image": "https://arabianchild.org/wp-content/uploads/2025/09/cache-level-3-EYE-ITL-AR.png",
     "summary": "للعمل في مجال تعليم الطفولة المبكرة (معلمة الطفولة المبكرة)",
-    "audience": [],
-    "topics": [],
-    "outcomes": [],
-    "format": "",
-    "duration": "",
-    "accreditation": "",
-    "certificate": ""
+    "audience": [
+      "الراغبون في دخول مجال الطفولة المبكرة لأول مرة",
+      "الممارسون الحاليون العاملون مع الأطفال",
+      "المهنيون المنتقلون من قطاعات أخرى إلى الطفولة المبكرة"
+    ],
+    "topics": [
+      "مقدمة في دور مربي الطفولة المبكرة",
+      "النمو الشامل للطفل",
+      "الأطفال ذوو الاحتياجات التعليمية الخاصة والإعاقات (SEND)",
+      "الاتصال الفعّال في بيئة الطفولة المبكرة",
+      "متطلبات حماية الطفل ورفاهيته",
+      "الصحة والرفاهية والسلامة",
+      "تعزيز منهج فعّال في مرحلة الطفولة المبكرة",
+      "تقييم تعلّم الأطفال ونموهم",
+      "فهم اللعب للنمو الشامل والتعلّم",
+      "العمل بالشراكة"
+    ],
+    "outcomes": [
+      "فهم عميق لنمو الطفل من الميلاد حتى 5 سنوات",
+      "تطبيق إطار EYFS في تخطيط تجارب تعلّم عالية الجودة",
+      "مهارات الملاحظة والتقييم وتتبع تقدّم الأطفال",
+      "استراتيجيات الممارسة الشمولية ودعم ذوي الاحتياجات الخاصة",
+      "إدارة الصف والتواصل مع الأسر والزملاء"
+    ],
+    "format": "تعلّم إلكتروني ذاتي مع دعم المدرب، أو بقيادة مدرب عبر الإنترنت، أو تدريب حضوري",
+    "duration": "12 شهرًا؛ 950 ساعة معتمدة (TQT)",
+    "accreditation": "NCFE CACHE (المملكة المتحدة) بالشراكة مع الطفل العربي؛ معتمد من KHDA؛ مدعوم من هدف",
+    "certificate": "دبلوم كاش المستوى الثالث للعمل في مجال تعليم الطفولة المبكرة (معلمة الطفولة المبكرة)"
   },
   {
     "slug": "cache-level3-diploma-for-early-year-educator",
     "lang": "en",
     "category": "teachers",
     "title": "NCFE CACHE Level 3 Diploma",
-    "image": "https://arabianchild.org/wp-content/uploads/2025/09/cache-level-3-course-page.png",
+    "image": "https://arabianchild.org/wp-content/uploads/2025/09/cache-level-3-EYE-ITL.png",
     "summary": "for Working in the Early Years Sector (Early Years Educator)",
-    "audience": [],
-    "topics": [],
-    "outcomes": [],
-    "format": "",
-    "duration": "",
-    "accreditation": "",
-    "certificate": ""
+    "audience": [
+      "Aspiring early years educators new to the sector",
+      "Current practitioners seeking a formal Level 3 qualification",
+      "Career changers moving into early childhood education"
+    ],
+    "topics": [
+      "Introduction to the role of an Early Years Educator",
+      "Holistic child development",
+      "Children with SEND",
+      "Effective communication in an early years setting",
+      "Safeguarding and welfare requirements",
+      "Health, wellbeing and safety",
+      "Promoting an effective early years curriculum",
+      "Assessment of children's learning and development",
+      "Understanding play for holistic development",
+      "Partnership working"
+    ],
+    "outcomes": [
+      "Understand child development from birth to 5 years",
+      "Apply the EYFS framework to plan quality learning",
+      "Observe and assess children's progress",
+      "Use inclusive practice and support children with SEN",
+      "Lead an early years classroom with confidence"
+    ],
+    "format": "Live online, instructor-led sessions on a structured weekly schedule",
+    "duration": "12 months; Total Qualification Time 950 hours",
+    "accreditation": "NCFE CACHE (UK) in partnership with Arabian Child; approved by KHDA; supported by HADAF",
+    "certificate": "NCFE CACHE Level 3 Diploma for Working in the Early Years Sector (Early Years Educator)"
   },
   {
     "slug": "child-care-administration-certificate-in-partnership-with-penn-foster-university",
@@ -186,175 +353,602 @@
     "title": "Administration of an Early Childhood Education Center",
     "image": "https://arabianchild.org/wp-content/uploads/2025/04/PennFoster-5.png",
     "summary": "In Partnership with Penn Foster University",
-    "audience": [],
-    "topics": [],
-    "outcomes": [],
-    "format": "",
-    "duration": "",
-    "accreditation": "",
-    "certificate": ""
+    "audience": [
+      "Aspiring and current child care centre administrators",
+      "Early childhood educators moving into leadership",
+      "Professionals working with children from birth to 8 years",
+      "Learners seeking CEUs or career advancement in ECE"
+    ],
+    "topics": [
+      "Administering early childhood programs",
+      "Developing early years programs and curriculum",
+      "Family and community partnerships",
+      "Designing learning environments and playgrounds",
+      "Budgeting, marketing and financial planning",
+      "Staff development and leadership",
+      "Quality assessment and reflective practice"
+    ],
+    "outcomes": [
+      "Lead and administer high-quality early childhood programs",
+      "Design, plan and evaluate engaging learning environments",
+      "Build stronger relationships with families, staff and the community",
+      "Gain practical budgeting and program growth skills"
+    ],
+    "format": "Fully online, self-paced, with video lessons, readings, quizzes and practical exercises",
+    "duration": "Self-paced (weeks to months)",
+    "accreditation": "Penn Foster (USA); KHDA accredited",
+    "certificate": "Penn Foster Career Certificate: Administration of an Early Childhood Education Center"
   },
   {
     "slug": "intro-early-years-education-and-care-arabic",
     "lang": "ar",
     "category": "supportStaff",
     "title": "شهادة مقدمة في تعليم الطفولة المبكرة",
-    "image": "",
+    "image": "https://arabianchild.org/wp-content/uploads/2025/02/شهادة-مُقدِمة-في-تعليم-الطفولة-المبكرة.png",
     "summary": "يوفر هذا البرنامج المعرفة الأساسية حول رعاية الرضع والأطفال الصغار والأطفال في سن ما قبل المدرسة بطريقة مهنية ومسؤولة.",
-    "audience": [],
-    "topics": [],
-    "outcomes": [],
-    "format": "",
-    "duration": "",
-    "accreditation": "",
-    "certificate": ""
+    "audience": [
+      "معلمات الطفولة المبكرة الطموحات",
+      "أولياء الأمور ومقدّمات الرعاية",
+      "من يغيّرن مسارهن المهني نحو رعاية الأطفال",
+      "مساعدات التدريس وجليسات الأطفال والمشرفات"
+    ],
+    "topics": [
+      "سلامة الأطفال في برامج الطفولة المبكرة",
+      "الممارسات الصحية في برامج الطفولة المبكرة",
+      "الغذاء والتغذية الصحية في الطفولة المبكرة",
+      "البيئة التعليمية في مراحل الطفولة المبكرة",
+      "الاستعداد لحالات الطوارئ في مراكز الطفولة المبكرة"
+    ],
+    "outcomes": [
+      "فهم أساسيات تعليم الطفولة المبكرة",
+      "تطبيق معايير النظافة والسلامة",
+      "تصميم بيئات تعليمية آمنة وغنية",
+      "التخطيط لحالات الطوارئ والتعامل معها",
+      "دعم التغذية الصحية للأطفال"
+    ],
+    "format": "دراسة ذاتية عبر الإنترنت مع وصول على مدار الساعة",
+    "duration": "30 ساعة تدريبية موجّهة، بواقع 3–6 ساعات أسبوعيًا",
+    "accreditation": "KHDA (الإمارات)",
+    "certificate": "شهادة مُقدِمة في تعليم ورعاية الطفولة المبكرة تُمنح عند إتمام البرنامج بنجاح"
   },
   {
     "slug": "introduction-to-early-childhood-education-and-care",
     "lang": "en",
     "category": "supportStaff",
     "title": "Introduction to Early Childhood Education and Care",
-    "image": "https://arabianchild.org/wp-content/uploads/2025/02/Introduction-to-ECE-english.jpg",
+    "image": "https://arabianchild.org/wp-content/uploads/2026/11/Introduction-to-Early-Childhood-Education-and-Care.png",
     "summary": "This program provides foundational knowledge on caring for infants, toddlers, and young children in a professional and responsible manner.",
-    "audience": [],
-    "topics": [],
-    "outcomes": [],
-    "format": "",
-    "duration": "",
-    "accreditation": "",
-    "certificate": ""
+    "audience": [
+      "Aspiring early childhood educators",
+      "Parents and caregivers seeking formal knowledge",
+      "Career changers entering childcare",
+      "Teaching assistants, babysitters and supervisors"
+    ],
+    "topics": [
+      "Healthy Practices in Early Childhood Programs",
+      "Safety in Early Childhood Program Environments",
+      "Emergency Preparedness in Childhood Centres",
+      "Learning Environments for Early Childhood Programs",
+      "Nutrition in the Early Years"
+    ],
+    "outcomes": [
+      "Understand early childhood education fundamentals",
+      "Apply hygiene and safety standards",
+      "Create safe, engaging learning environments",
+      "Plan for emergencies",
+      "Support healthy nutrition"
+    ],
+    "format": "Self-paced online with instructor guidance and 24/7 access",
+    "duration": "30 guided hours, 3-6 hours per week",
+    "accreditation": "KHDA (UAE)",
+    "certificate": "Entry-level certificate awarded on successful completion"
   },
   {
     "slug": "ncfe-cache-level-3-special-educational-needs-coordinators-senco",
     "lang": "ar",
     "category": "specialists",
     "title": "شهادة المستوى الثالث (SENCo)",
-    "image": "https://arabianchild.org/wp-content/uploads/2025/09/cache-level-3-instructor-led-AR-.png",
+    "image": "https://arabianchild.org/wp-content/uploads/2025/09/cache-level-3-instructor-led-AR.png",
     "summary": "لمنسقي الاحتياجات التعليمية الخاصة في مرحلة الطفولة المبكرة",
-    "audience": [],
-    "topics": [],
-    "outcomes": [],
-    "format": "",
-    "duration": "",
-    "accreditation": "",
-    "certificate": ""
+    "audience": [
+      "متعلمون بعمر 18 عامًا فأكثر",
+      "العاملون أو المهتمون بالطفولة المبكرة",
+      "العاملون في الرعاية الصحية والخدمة الاجتماعية والتمريض والإرشاد"
+    ],
+    "topics": [
+      "أدوار ومسؤوليات منسّق الاحتياجات التعليمية الخاصة (SENCo) في الطفولة المبكرة",
+      "استراتيجيات وتقنيات دعم الأطفال والأسر",
+      "الإرشادات والتشريعات الخاصة بـ SEND",
+      "الاكتشاف المبكر ونهج التدرّج",
+      "الشراكة مع الأسر والجهات المتعددة",
+      "دعم الإنجليزية كلغة إضافية (EAL)",
+      "خطط التعليم والصحة والرعاية (EHC)"
+    ],
+    "outcomes": [
+      "فهم أدوار ومسؤوليات SENCo في الطفولة المبكرة",
+      "تصميم وتقييم استراتيجيات دعم الأطفال والأسر",
+      "تطبيق التشريعات والإرشادات الخاصة بـ SEN",
+      "قيادة ممارسات الشمول في رياض الأطفال"
+    ],
+    "format": "تدريب مباشر بقيادة مدرّب عبر الإنترنت، بدعم مدرّب",
+    "duration": "4 أشهر، 34 ساعة تدريبية",
+    "accreditation": "NCFE CACHE (المملكة المتحدة) بالشراكة مع Arabian Child، وKHDA",
+    "certificate": "شهادة إلكترونية موثّقة من Arabian Child (الإمارات)"
   },
   {
     "slug": "ncfe-cache-level-3-babies-under2-ar",
     "lang": "ar",
     "category": "specialists",
     "title": "شهادة كاش المستوى الثالث",
-    "image": "https://arabianchild.org/wp-content/uploads/2025/10/%D8%B4%D9%87%D8%A7%D8%AF%D8%A9-%D9%83%D8%A7%D8%B4-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%85%D8%B9-%D8%A7%D9%84%D8%B1%D8%B6%D9%91%D8%B9-%D9%88%D8%A7%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D8%A7%D9%84%D8%B5%D8%BA%D8%A7%D8%B1-%D8%AF%D9%88%D9%86-%D8%B3%D9%86-%D8%A7%D9%84%D8%B3%D9%86%D8%AA%D9%8A%D9%86-1536x864.jpg",
+    "image": "https://arabianchild.org/wp-content/uploads/2025/10/شهادة-كاش-المستوى-الثالث-في-العمل-مع-الرضّع-والأطفال-الصغار-دون-سن-السنتين.png",
     "summary": "في العمل مع الرضّع والأطفال الصغار دون سن السنتين",
-    "audience": [],
-    "topics": [],
-    "outcomes": [],
-    "format": "",
-    "duration": "",
-    "accreditation": "",
-    "certificate": ""
+    "audience": [
+      "معلمات ومقدمو الرعاية في غرف الرضع والحضانات",
+      "المساعدات التربويات العاملات مع الأطفال دون سنتين",
+      "المشرفات والقيادات في مراكز الطفولة المبكرة",
+      "الحضانات ومراكز الطفولة المبكرة"
+    ],
+    "topics": [
+      "فهم الاحتياجات الفردية للرّضع",
+      "الرعاية الشاملة وفق إطار EYFS",
+      "بناء العلاقات الدافئة والمستجيبة",
+      "دعم التطور والتعلم",
+      "دورة التفاعل المستجيب Return and Serve",
+      "تنظيم غرفة الرضع والبيئة المحفزة",
+      "الأنشطة المناسبة نمائيًا لمرحلة الرضاعة"
+    ],
+    "outcomes": [
+      "فهم الاحتياجات الفردية للرضع وفق إطار EYFS",
+      "تقديم رعاية شاملة ومستجيبة",
+      "بناء علاقات دافئة وآمنة مع الأطفال وأسرهم",
+      "توظيف الأبحاث العلمية في دعم التطور والتعلم"
+    ],
+    "format": "أونلاين",
+    "duration": "40 ساعة تعلم موجهة",
+    "accreditation": "NCFE CACHE (المملكة المتحدة)، وKHDA في الإمارات، وTVTC في السعودية",
+    "certificate": "شهادة المستوى الثالث من NCFE CACHE في العمل مع الرضع والأطفال دون سنتين، وشهادة CPD"
   },
   {
     "slug": "ncfe-cache-level-3-award-for-educational-needs-coordinators-in-early-years-settings-senco",
     "lang": "en",
     "category": "specialists",
     "title": "NCFE CACHE Level 3 (SENCo)",
-    "image": "https://arabianchild.org/wp-content/uploads/2025/09/cache-level-3-instructor-led-1.png",
+    "image": "https://arabianchild.org/wp-content/uploads/2025/09/cache-level-3-instructor-led-3.png",
     "summary": "Award for Educational Needs Coordinators in Early Years Settings",
-    "audience": [],
-    "topics": [],
-    "outcomes": [],
-    "format": "",
-    "duration": "",
-    "accreditation": "",
-    "certificate": ""
+    "audience": [
+      "ممارسو الطفولة المبكرة في المؤسسات الخاصة أو التطوعية أو المستقلة",
+      "ممارسون يعملون كمنسّق SENCo أو يرغبون في ذلك",
+      "مقدمو رعاية الأطفال في المنازل (childminders) الداعمون لأطفال SEND",
+      "المسؤولون عن دعم الأطفال ذوي الاحتياجات التعليمية الخاصة",
+      "متعلمون بعمر 16 عامًا فأكثر"
+    ],
+    "topics": [
+      "أدوار ومسؤوليات SENCo في الطفولة المبكرة",
+      "استراتيجيات وتقنيات دعم الأطفال والأسر",
+      "مبادئ وتشريعات SEND",
+      "الشراكة مع الأسر والجهات",
+      "الاكتشاف المبكر ونهج التدرّج",
+      "دعم الإنجليزية كلغة إضافية (EAL)",
+      "خطط التعليم والصحة والرعاية (EHC)",
+      "الممارسة الانعكاسية"
+    ],
+    "outcomes": [
+      "فهم دور SENCo في الطفولة المبكرة",
+      "فهم مبادئ وتشريعات SEND",
+      "العمل بالشراكة مع الأسر والجهات",
+      "تطبيق الاكتشاف المبكر ونهج التدرّج",
+      "الممارسة كمهني انعكاسي"
+    ],
+    "format": "حصص مباشرة بقيادة مدرّب عبر Microsoft Teams أو تعلّم إلكتروني ذاتي",
+    "duration": "4 أشهر، 34 ساعة إجمالي وقت المؤهل",
+    "accreditation": "NCFE CACHE (المملكة المتحدة) بالشراكة مع Arabian Child، وKHDA",
+    "certificate": "جائزة NCFE CACHE المستوى الثالث لمنسقي الاحتياجات التعليمية الخاصة في الطفولة المبكرة، وشهادة إلكترونية موثّقة من Arabian Child"
   },
   {
     "slug": "cache-level-3-in-working-with-babies-under2",
     "lang": "en",
     "category": "specialists",
     "title": "NCFE CACHE Level 3",
-    "image": "https://arabianchild.org/wp-content/uploads/2025/10/NCFE-CACHE-Level-3-Award-in-Working-with-Babies-and-Young-Children-Under-2-Years.jpg",
+    "image": "https://arabianchild.org/wp-content/uploads/2025/10/NCFE-CACHE-Level-3-Award-in-Working-with-Babies-and-Young-Children-Under-2-Years.png",
     "summary": "Award in Working with Babies and Young Children Under 2 Years",
-    "audience": [],
-    "topics": [],
-    "outcomes": [],
-    "format": "",
-    "duration": "",
-    "accreditation": "",
-    "certificate": ""
+    "audience": [
+      "Teachers and caregivers in baby rooms and nurseries",
+      "Teaching assistants working with children under two",
+      "Supervisors and leaders in early childhood centres",
+      "Nurseries and early childhood centres"
+    ],
+    "topics": [
+      "Understanding the individual needs of babies",
+      "Holistic care within the EYFS framework",
+      "Building warm and responsive relationships",
+      "Supporting development and learning",
+      "Return and serve responsive interaction",
+      "Organizing the baby room environment",
+      "Developmentally appropriate activities for infancy"
+    ],
+    "outcomes": [
+      "Understand babies' individual needs under the EYFS",
+      "Provide holistic, responsive care",
+      "Build trusting relationships with children and families",
+      "Apply research to support development and learning"
+    ],
+    "format": "Instructor-led training and self-paced",
+    "duration": "2 months, 60 hours total qualification time",
+    "accreditation": "NCFE CACHE (UK), KHDA approved, TVTC",
+    "certificate": "NCFE CACHE Level 3 Award in Working with Babies and Young Children Under 2 Years"
   },
   {
     "slug": "cache-assessor-course",
     "lang": "en",
     "category": "specialists",
     "title": "NCFE CACHE Level 3 Certificate",
-    "image": "https://arabianchild.org/wp-content/uploads/2025/07/PennFoster-3.png",
+    "image": "https://arabianchild.org/wp-content/uploads/2025/07/Certificate-in-Assessing-Vocational.png",
     "summary": "in Assessing Vocational Achievement",
-    "audience": [],
-    "topics": [],
-    "outcomes": [],
-    "format": "",
-    "duration": "",
-    "accreditation": "",
-    "certificate": ""
+    "audience": [
+      "Educational and administrative leaders",
+      "Quality coordinators",
+      "Training and professional development officers",
+      "Experienced teachers moving into an assessor role"
+    ],
+    "topics": [
+      "Understanding the principles and practices of assessment",
+      "Assess occupational competence in the work environment",
+      "Assess vocational skills, knowledge and understanding",
+      "Observation, questioning and witness testimony",
+      "Evidence collection and quality improvement"
+    ],
+    "outcomes": [
+      "Understand professional assessment principles",
+      "Conduct systematic, documented observation",
+      "Collect and analyze evidence and judge performance",
+      "Provide developmental feedback to staff",
+      "Support quality and continuous improvement"
+    ],
+    "format": "Instructor-led or self-paced",
+    "duration": "6 months, 84 guided learning hours, 150 hours total qualification time",
+    "accreditation": "NCFE CACHE (UK), KHDA approved",
+    "certificate": "NCFE Level 3 Certificate in Assessing Vocational Achievement (CAVA)"
   },
   {
     "slug": "learnproen",
     "lang": "en",
     "category": "LearnPro",
     "title": "LearnPro: professional learning in early childhood",
-    "image": "https://arabianchild.org/wp-content/uploads/2025/08/ChatGPT-Image-Aug-16-2025-05_26_34-PM.png",
+    "image": "https://arabianchild.org/wp-content/uploads/2025/11/LearnPro-EN.png",
     "summary": "LearnPro is an annual professional development membership designed to enhance the skills of early childhood professionals.",
     "audience": [
       "Teachers and teaching assistants",
-      "Social counselors",
+      "Social workers and counselors",
       "Administrators and leaders",
-      "Parents"
+      "Engaged parents"
     ],
     "topics": [
       "Health and safety",
       "Child protection",
-      "Curriculum and teaching methods",
-      "Behavior and inclusion, including special educational needs",
-      "Family communication",
+      "Curriculum and pedagogy",
+      "Behavior and inclusion",
+      "Family engagement",
       "Leadership and management",
       "Child development",
-      "Educational technology"
+      "EdTech"
     ],
-    "outcomes": [],
-    "format": "Online, self-paced, on mobile or computer",
-    "duration": "",
-    "accreditation": "",
-    "certificate": "Digital CPD certificate after each qualifying course"
+    "outcomes": [
+      "Practical learning you can apply right away",
+      "Learning without time or place limits",
+      "Downloadable CPD e-certificate after each eligible course",
+      "Content co-developed with partner universities and colleges"
+    ],
+    "format": "Online self-paced, on mobile or desktop, bilingual Arabic and English",
+    "duration": "Learn at your own pace with 24/7 access",
+    "accreditation": "Accredited CPD, offered by Arabian Child Institute with Global Childhood Academy",
+    "certificate": "CPD e-certificate for each eligible course"
   },
   {
     "slug": "learnproar",
     "lang": "ar",
     "category": "LearnPro",
     "title": "LearnPro: التعلم المهني في الطفولة المبكرة",
-    "image": "https://arabianchild.org/wp-content/uploads/2025/08/ChatGPT-Image-Aug-16-2025-05_26_34-PM.png",
+    "image": "https://arabianchild.org/wp-content/uploads/2025/08/LearnPro-AR.png",
     "summary": "LearnPro هي عضوية تطوير مهني سنوية مصممة لرفع كفاءة العاملين في مجال الطفولة المبكرة.",
     "audience": [
       "المعلمون ومساعدو المعلمين",
-      "المرشدون الاجتماعيون",
-      "الإداريون والقيادات",
-      "أولياء الأمور"
+      "المرشدون والأخصائيون الاجتماعيون",
+      "الإداريون والمديرون",
+      "أولياء الأمور المهتمون"
     ],
     "topics": [
       "الصحة والسلامة",
       "حماية الطفل",
-      "المناهج وطرق التدريس",
-      "السلوك والدمج، ومنها الاحتياجات التعليمية الخاصة",
+      "المنهج وطرائق التدريس",
+      "السلوك والإدماج",
       "التواصل مع الأسرة",
       "القيادة والإدارة",
       "نمو الطفل",
-      "التقنية التعليمية"
+      "تكنولوجيا التعليم"
     ],
-    "outcomes": [],
-    "format": "عبر الإنترنت، بالسرعة التي تناسبك، من الجوال أو الحاسوب",
+    "outcomes": [
+      "تعلم عملي سريع التطبيق",
+      "تعلم دون قيود المكان والزمان",
+      "شهادة CPD إلكترونية قابلة للتنزيل بعد كل مساق مؤهِّل",
+      "محتوى مصمم بالشراكة مع جامعات وكليات"
+    ],
+    "format": "تعلّم ذاتي عبر الإنترنت من الجوال أو الحاسوب، بالعربية والإنجليزية",
+    "duration": "بالوتيرة التي تناسبك مع وصول فوري على مدار الساعة",
+    "accreditation": "مساقات معتمدة CPD من معهد الطفل العربي بدعم من Global Childhood Academy",
+    "certificate": "شهادة CPD إلكترونية لكل مساق مؤهَّل"
+  },
+  {
+    "slug": "leading-change-in-early-childhood-centers-utilizing-ecra-standards-to-elevate-practice-ar",
+    "lang": "ar",
+    "category": "leaders",
+    "title": "قيادة التغيير في مراكز الطفولة المبكرة",
+    "image": "https://arabianchild.org/wp-content/uploads/2026/03/ECRA_ar.png",
+    "summary": "صُمم هذا البرنامج لتزويد المشاركين بالمعرفة العملية والأدوات الحديثة التي تساعدهم على تطوير المهارات، رفع جودة الممارسة، وتحقيق أثر ملموس في بيئة العمل. يجمع بين المحتوى المهني الموجّه، والتطبيق العملي، والإرشاد المتخصص ليمنحك تجربة تعلّم واضحة، مرنة، ومرتبطة باحتياجات الواقع.",
+    "audience": [
+      "مديرات الحضانات ورياض الأطفال ومراكز الطفولة المبكرة",
+      "المشرفات الأكاديميات",
+      "الفرق القيادية المعنية بضمان الجودة والتحسين المستمر"
+    ],
+    "topics": [
+      "فهم إطار ECRA: الرسالة والمجالات والمعايير ومستويات الاعتماد",
+      "عملية الاعتماد وجمع الأدلة",
+      "التقديم والتقييم الذاتي والتوثيق",
+      "الزيارات الميدانية وتفسير التقارير",
+      "تحسين الجودة وخطط العمل",
+      "إدارة التغيير وقيادة الفرق",
+      "التواصل مع أصحاب العلاقة"
+    ],
+    "outcomes": [
+      "فهم المبادئ والمجالات والمستويات في إطار اعتماد ECRA",
+      "إجراء تقييم ذاتي لتحديد نقاط القوة ومجالات التحسين",
+      "جمع الأدلة وتوثيقها وفق معايير ECRA",
+      "تطوير خطط عمل لتحسين الجودة المستدام",
+      "قيادة التغيير والتواصل مع أولياء الأمور والموظفين والمجتمع"
+    ],
+    "format": "تدريب عن بُعد أونلاين عبر Zoom أو ما يعادله",
+    "duration": "يومان تدريبيان، 6 ساعات إجمالاً (3 ساعات يوميًا)",
+    "accreditation": "ECRA (أمريكا) وTVTC (السعودية)",
+    "certificate": "شهادة تصدر باللغتين العربية والإنجليزية"
+  },
+  {
+    "slug": "ncfe-cache-level-2-arabic-2",
+    "lang": "ar",
+    "category": "teachers",
+    "title": "شهادة كاش المستوى الثاني",
+    "image": "https://arabianchild.org/wp-content/uploads/2025/09/CACHE-Level-2-Intro-PH-AR.png",
+    "summary": "مقدمة في العناية بالأطفال وخدمات اليافعين",
+    "audience": [
+      "الممارسون الجدد في مجال رعاية الطفل",
+      "الممارسون الحاليون في رعاية الطفل",
+      "من يبدأ مسارًا مهنيًا في الطفولة المبكرة بعمر 18 سنة فأكثر"
+    ],
+    "topics": [
+      "حماية رفاه الأطفال واليافعين",
+      "أهمية اللعب للتعلّم المبكر",
+      "قيمة اللعب للأطفال الصغار",
+      "نمو الأطفال الصغار",
+      "مشاركة الخبرات التعليمية مع الأطفال"
+    ],
+    "outcomes": [
+      "حماية ورعاية رفاه الأطفال واليافعين",
+      "فهم أهمية اللعب ضمن التعلّم المبكر",
+      "فهم تقدّم النمو في أول ثلاث سنوات",
+      "التأهل لأدوار مثل مساعدة معلمة ومعلمة متدرّبة ومعلمة ظل",
+      "الانتقال إلى CACHE المستوى الثالث"
+    ],
+    "format": "تعلّم حضوري",
+    "duration": "شهران (60 يومًا)؛ 120 ساعة تعلّم موجّه (GLH)",
+    "accreditation": "NCFE CACHE (المملكة المتحدة) بالشراكة مع الطفل العربي",
+    "certificate": "شهادة كاش المستوى الثاني التأهيلية مقدمة في العناية بالأطفال وخدمات الصغار"
+  },
+  {
+    "slug": "ncfe-cache-level-2-arabic-uae",
+    "lang": "ar",
+    "category": "teachers",
+    "title": "شهادة كاش المستوى الثاني (معتمدة من KHDA)",
+    "image": "https://arabianchild.org/wp-content/uploads/2026/11/CACHE-Level-2-Intro-SP-AR-1.png",
+    "summary": "مقدمة في رعاية الأطفال واليافعين: أساسيات حماية الطفل، ومراحل النمو، ودور اللعب في التعلّم. تعلّم ذاتي على مدى ٤ أشهر، بواقع ١١٧ ساعة تعلّم موجّه، ومعتمد من KHDA.",
+    "audience": [
+      "الممارسون الجدد في مجال رعاية الطفل",
+      "الممارسون الحاليون في رعاية الطفل",
+      "من يبدأ مسارًا مهنيًا في الطفولة المبكرة بعمر 18 سنة فأكثر"
+    ],
+    "topics": [
+      "حماية رفاه الأطفال واليافعين",
+      "أهمية اللعب للتعلّم المبكر",
+      "قيمة اللعب للأطفال الصغار",
+      "نمو الأطفال الصغار",
+      "مشاركة الخبرات التعليمية مع الأطفال"
+    ],
+    "outcomes": [
+      "حماية ورعاية رفاه الأطفال واليافعين",
+      "فهم أهمية اللعب ضمن التعلّم المبكر",
+      "فهم تقدّم النمو في أول ثلاث سنوات",
+      "التأهل لأدوار مثل مساعدة معلمة ومعلمة متدرّبة ومعلمة ظل",
+      "الانتقال إلى CACHE المستوى الثالث"
+    ],
+    "format": "تعلّم عن بعد",
+    "duration": "4 أشهر (120 يومًا)؛ 117 ساعة تعلّم موجّه (GLH) و160 ساعة TQT",
+    "accreditation": "NCFE CACHE (المملكة المتحدة) بالشراكة مع Arabian Child",
+    "certificate": "شهادة كاش المستوى الثاني مقدمة في العناية بالأطفال وخدمات اليافعين"
+  },
+  {
+    "slug": "cache-assessor-course-ar",
+    "lang": "ar",
+    "category": "specialists",
+    "title": "برنامج كاش المستوى الثالث في تقييم الإنجاز المهني (CAVA)",
+    "image": "https://arabianchild.org/wp-content/uploads/2026/03/Certificate-in-Assessing-Vocational-ar.png",
+    "summary": "مؤهل بريطاني يؤهلك لتصبح مُقيِّمًا مهنيًا معتمدًا. يكسبك مهارات التقييم والملاحظة المهنية وجمع الأدلة والتغذية الراجعة. مناسب للقيادات التربوية ومنسقات الجودة والمدربات والمعلمات الخبيرات.",
+    "audience": [
+      "القادة التربويون والإداريون",
+      "منسقو الجودة",
+      "مسؤولو التدريب والتطوير المهني",
+      "المعلمون ذوو الخبرة الراغبون في دور المُقيِّم المهني"
+    ],
+    "topics": [
+      "فهم مبادئ وممارسات التقييم",
+      "تقييم الكفاءة المهنية في بيئة العمل",
+      "تقييم المهارات والمعارف والفهم المهني",
+      "الملاحظة المهنية",
+      "توثيق الأدلة",
+      "تقديم التغذية الراجعة التطويرية"
+    ],
+    "outcomes": [
+      "فهم مبادئ التقييم المهني",
+      "إجراء الملاحظة المهنية بأسلوب منهجي",
+      "جمع الأدلة وتحليلها والحكم على الأداء",
+      "تقديم تغذية راجعة فعّالة",
+      "دعم الجودة والتحسين المستمر"
+    ],
+    "format": "جلسات مباشرة عبر الإنترنت مع ملاحظات ميدانية حضورية في موقع العمل",
+    "duration": "6 أشهر، 6 جلسات تفاعلية (84 ساعة تعلّم موجّه)",
+    "accreditation": "NCFE CACHE في المملكة المتحدة، واعتماد إضافي من KHDA",
+    "certificate": "مؤهل NCFE CACHE المستوى الثالث في تقييم الإنجاز المهني (CAVA)"
+  },
+  {
+    "slug": "level-3-child-protection-coordinator-ar",
+    "lang": "ar",
+    "category": "specialists",
+    "title": "منسّق حماية الطفل والمسؤول المعيَّن عن الحماية (CPC/DSL) – المستوى الثالث",
+    "image": "https://arabianchild.org/wp-content/uploads/2026/12/Child-Protection-and-Safeguarding-in-Early-Childhood-level-3.png",
+    "summary": "برنامج من ١١ ساعة تدريبية (٥ عبر الإنترنت و٦ حضوريًا) ضمن مصفوفة تدريب الحماية لدى KHDA، يؤهّل مسؤول الحماية في مركزك لتقييم المخاوف والإحالة وقيادة الاستجابة. يتضمن تقييمين: المعرفة والكفاءة العملية.",
+    "audience": [
+      "المسؤولون المعيَّنون عن الحماية (DSL)",
+      "منسقو حماية الطفل (CPC)",
+      "نواب المسؤولين ومنسقي حماية الطفل",
+      "مديرو الحضانات وقادة المدارس وأعضاء فريق الحماية"
+    ],
+    "topics": [
+      "دور منسّق الحماية وإطار KHDA",
+      "الإساءة والأذى والصدمة ومؤشراتها",
+      "مستويات الخطورة ومسارات الإحالة",
+      "الاستجابة للإفصاح وخطط السلامة",
+      "كتابة الإحالات والتصعيد",
+      "العمل الآمن مع الأسر",
+      "توثيق الحالات ومشاركة المعلومات",
+      "المخاوف المتعلقة بسلوك البالغين"
+    ],
+    "outcomes": [
+      "تقييم مخاوف الحماية وتطبيق مستويات الخطورة",
+      "الاستجابة الآمنة للإفصاح",
+      "إعداد إحالات دقيقة ومتابعتها",
+      "التنسيق مع الفرق والجهات الخارجية",
+      "إدارة سجلات الحماية السرية"
+    ],
+    "format": "مدمج: جزء مباشر عبر الإنترنت مع مدرّبة وورشة حضورية لدراسة الحالات",
+    "duration": "11 ساعة تدريبية تقريبًا (5 ساعات عبر الإنترنت و6 ساعات حضوري)",
+    "accreditation": "مبني على مصفوفة تدريب الحماية الصادرة عن KHDA",
+    "certificate": "شهادة إتمام ناجح للمستوى الثالث (CPC/DSL) بعد اجتياز التقييمين المعرفي والعملي"
+  },
+  {
+    "slug": "level-3-child-protection-coordinator",
+    "lang": "en",
+    "category": "specialists",
+    "title": "Level 3 Child Protection Coordinator (CPC/DSL)",
+    "image": "https://arabianchild.org/wp-content/uploads/2026/12/Child-Protection-Coordinator.png",
+    "summary": "Eleven training hours (5 live online, 6 in person) on the KHDA Safeguarding Training Matrix. Prepares your safeguarding lead to assess concerns, make referrals and lead the response. Includes two assessments: knowledge and practical competence.",
+    "audience": [
+      "Designated Safeguarding Leads (DSLs)",
+      "Child Protection Coordinators (CPCs)",
+      "Deputy DSLs and deputy CPCs",
+      "Nursery managers, school leaders and safeguarding team members"
+    ],
+    "topics": [
+      "The CPC/DSL role and the KHDA policy framework",
+      "Abuse, harm and trauma indicators",
+      "Risk thresholds and referral routes",
+      "Responding to disclosures and safety planning",
+      "Referral writing and escalation",
+      "Working safely with families",
+      "Recording and information sharing",
+      "Concerns about adult conduct"
+    ],
+    "outcomes": [
+      "Assess safeguarding concerns using risk thresholds",
+      "Respond safely to a disclosure",
+      "Write accurate referrals and follow them up",
+      "Coordinate with internal teams and external authorities",
+      "Keep confidential safeguarding records"
+    ],
+    "format": "Blended: live online with a trainer plus a face-to-face case workshop",
+    "duration": "11 hours approximately (5 hours online, 6 hours face-to-face)",
+    "accreditation": "Built on the KHDA Safeguarding Training Matrix",
+    "certificate": "Certificate of successful completion of Level 3 CPC/DSL training after passing both assessments"
+  },
+  {
+    "slug": "ecra-early-childhood-rating-and-accreditation-ar",
+    "lang": "ar",
+    "category": "leaders",
+    "title": "الاعتماد الدولي للطفولة المبكرة ECRA",
+    "image": "https://arabianchild.org/wp-content/uploads/2025/02/UPDATED-new-thumbnails-for-courses-1.png",
+    "summary": "اعتماد الطفولة المبكرة ECRA يساعد رياض الأطفال والحضانات ومراكز تنمية الطفل على رفع جودة التعليم والرعاية، وتحسين صحة وسلامة الأطفال، وبناء ثقة أولياء الأمور.",
+    "audience": [
+      "مراكز التعليم المبكر",
+      "مرافق الرعاية النهارية",
+      "برامج ذوي الاحتياجات الخاصة",
+      "رياض الأطفال",
+      "مراكز تنمية الطفل",
+      "برامج ما بعد المدرسة"
+    ],
+    "topics": [
+      "القيادة والإدارة",
+      "التعليم والتعلم",
+      "صحة الأطفال وسلامتهم",
+      "البيئة التعليمية",
+      "مشاركة الأسرة والمجتمع",
+      "التطوير المهني للكوادر",
+      "تقديم الطلب",
+      "التقييم الذاتي والمراجعة",
+      "تنفيذ التحسينات",
+      "التقييم الرسمي من فريق ECRA"
+    ],
+    "outcomes": [
+      "اعتراف دولي بجودة المركز",
+      "تحسين الكفاءة التشغيلية",
+      "تعزيز ثقة أولياء الأمور",
+      "إطار منهجي للتحسين المستمر"
+    ],
+    "format": "خدمة اعتماد للمراكز بدعم من الطفل العربي عبر خمس مراحل",
     "duration": "",
-    "accreditation": "",
-    "certificate": "شهادة CPD رقمية بعد كل برنامج مؤهل"
+    "accreditation": "ECRA (تصنيف واعتماد الطفولة المبكرة)، والطفل العربي هو الجهة المعتمدة لإدارته في الشرق الأوسط",
+    "certificate": "شهادة الجودة عند الحصول على الاعتماد"
+  },
+  {
+    "slug": "ecra-early-childhood-rating-and-accreditation",
+    "lang": "en",
+    "category": "leaders",
+    "title": "ECRA International Accreditation",
+    "image": "https://arabianchild.org/wp-content/uploads/2025/02/UPDATED-new-thumbnails-for-courses.png",
+    "summary": "ECRA Early Childhood Accreditation supports nurseries, kindergartens, and early childhood centers to improve quality, child safety, and family trust.",
+    "audience": [
+      "Early childhood education centers",
+      "Daycare facilities",
+      "Special needs programs",
+      "Preschools",
+      "Child development centers",
+      "After-school programs"
+    ],
+    "topics": [
+      "Leadership and management",
+      "Teaching and learning",
+      "Child health and safety",
+      "Learning environment",
+      "Family and community engagement",
+      "Staff professional development",
+      "Application",
+      "Self-evaluation and quality review",
+      "Quality improvements",
+      "Official ECRA assessment"
+    ],
+    "outcomes": [
+      "International recognition of center quality",
+      "Stronger operational excellence",
+      "Greater parental trust",
+      "A structured framework for continuous improvement"
+    ],
+    "format": "Accreditation service for centers, supported by Arabian Child, in five stages",
+    "duration": "",
+    "accreditation": "ECRA (Early Childhood Rating and Accreditation), administered in the Middle East by Arabian Child",
+    "certificate": "Quality accreditation upon completion of the process"
   }
 ]
